@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 (2026-12-05)
+
+- New logo: your voice channel, you in the speaking ring, your friends on each side, the Xeneon bar under you.
+- One color in the dock and on the home screen; full color in the Edges app and the Store (Raidtech Edge Hub 0.12.11+).
+
 ## 1.1.0 (2026-12-05)
 
 - The Discord Edge is renamed **EdgeCord**, an unofficial companion for Discord, with its own logo.

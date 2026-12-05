@@ -45,6 +45,18 @@ island. It drops in from the top edge, morphs like a liquid drop and slips back 
 Updates come through the Store. EdgeCord was called **Discord** in the Store before 1.1.0: if you had it, it updates
 in place and keeps your settings.
 
+## Logo
+
+<p>
+  <img src="assets/logo.svg" width="96" alt="EdgeCord logo in color">
+  &nbsp;
+  <img src="assets/logo-small.svg" width="96" alt="EdgeCord logo, small sizes">
+</p>
+
+Your voice channel: you in the middle, in the green ring of whoever speaks, your friends on each side, the Xeneon
+bar under you. In color in the Edges app and the Store; in one color (`assets/logo-mono.svg`, `currentColor`) in the
+dock and on the home screen. Under 24 px, only you and the ring are kept (`logo-small.svg`, `logo-mono-small.svg`).
+
 ## Source code
 
 EdgeCord is built from the [Raidtech Edge repository](https://github.com/raidoudou/raidtech-edge)
