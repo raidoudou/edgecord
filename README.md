@@ -1,0 +1,61 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="EdgeCord: Discord by touch on the CORSAIR XENEON EDGE, an unofficial companion" width="100%">
+</p>
+
+# EdgeCord
+
+**EdgeCord** turns the **CORSAIR XENEON EDGE** touchscreen into a Discord panel: your voice channel, who is speaking,
+mute / deafen, channels, chat, DMs, soundboard and notifications, all by touch, while your game keeps the focus.
+
+It is an **Edge** for [Raidtech Edge](https://github.com/raidoudou/raidtech-edge), the free touch hub for the Xeneon
+Edge, installed in one tap from its **Store**.
+
+> EdgeCord is an unofficial companion, **not affiliated with, endorsed or sponsored by Discord Inc.** It only talks to
+> the Discord app on your PC through Discord's official local RPC, with a Discord application you create yourself:
+> **no token grabbing, no self-bot**.
+
+## What it does
+
+- **Voice**: your voice channel, who is speaking, mute / deafen (hold Mic to talk), hang up, per-person volume, "mute for me"
+- **Channels**: favorite and recent voice channels, every server with who is inside, join with one tap
+- **Chat**: voice channel chat or any text channel, images, GIFs, replies, reactions, send messages and quick replies
+- **Direct messages** and group DMs, **incoming calls** (answer / decline), mention and DM **notifications**
+- **Soundboard**, camera, screen share, microphone / output device, noise suppression, echo cancellation
+- **Streamer mode** (blurs messages and names), themes, adjustable size for the touchscreen
+
+### Edge Island
+
+While another Edge is on screen, EdgeCord lives in a small black pill at the top of the Xeneon, like a phone's dynamic
+island. It drops in from the top edge, morphs like a liquid drop and slips back when there is nothing to show.
+
+| When | The island shows |
+|---|---|
+| You are in a voice channel | The faces of the people in the call, a green ripple around whoever speaks, a mic key and hang up |
+| A call comes in | The caller, a ringing phone, Answer / Decline, a green light running around the edge |
+| A DM or a mention arrives | The sender and the start of the message for a few seconds; tap it to read the conversation |
+| Someone joins or leaves | Their face for a moment: "joined" with a green shock wave, "left" fading to grey |
+
+## Install
+
+1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** on your PC (Windows 10
+   or 11, no iCUE needed) and the Discord desktop app.
+2. On the Xeneon, open the **Store**, pick **EdgeCord**, tap **Install**.
+3. Follow the [Discord setup](https://github.com/raidoudou/raidtech-edge/blob/main/docs/DISCORD.md) (5 minutes, once).
+
+Updates come through the Store. EdgeCord was called **Discord** in the Store before 1.1.0: if you had it, it updates
+in place and keeps your settings.
+
+## Source code
+
+EdgeCord is built from the [Raidtech Edge repository](https://github.com/raidoudou/raidtech-edge)
+([`modules/discord`](https://github.com/raidoudou/raidtech-edge/tree/main/modules/discord), with the shared code in
+`apps/hub/src/modules/discord` and `apps/widget/src/modules/discord`), because it shares the hub's packages. The files
+the Store installs are in the [catalogue](https://github.com/raidoudou/raidtech-edge-modules/tree/main/modules/discord),
+each one checked against its SHA-256 before it is installed.
+
+Bugs and ideas: [issues](https://github.com/raidoudou/edgecord/issues). Changes: [CHANGELOG](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE). Discord is a trademark of Discord Inc. CORSAIR and XENEON are trademarks of CORSAIR. EdgeCord is not
+affiliated with either.
