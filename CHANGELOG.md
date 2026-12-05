@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-12-05)
+
+- Another Edge's island (a RaiderFlare raid, a reminder) no longer covers EdgeCord's header: EdgeCord starts under it while it is on screen.
+
 ## 1.2.0 (2026-12-05)
 
 - New logo: your voice channel, you in the speaking ring, your friends on each side, the Xeneon bar under you.
