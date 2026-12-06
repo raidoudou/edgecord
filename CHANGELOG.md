@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0 (2026-12-06)
+
+- With Raidtech Edge Hub 0.16, the Edge Island is drawn by the hub: EdgeCord only describes it (`useIsland`). It follows the island settings of the control panel (position, animations, how many at once, on or off), shares the screen with the other Edges' islands (an incoming call goes first), can be swiped away, and recent messages stay in the control panel. Older hubs keep EdgeCord's own island.
+
 ## 1.2.4 (2026-12-06)
 
 - The island slides with a little spring when it dodges EdgeCord's buttons, shrinks away into the top of the screen when there is no room, and drops back in when room comes back (no motion in Lite mode). Raidtech Edge Hub 0.15.1 does the same on the home screen.
