@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.3 (2026-12-06)
+
+- Another Edge's island (a RaiderFlare raid, an EdgePlay game, a FlareSync pop-up) no longer pushes EdgeCord down: it slides to a free spot of the header, where it covers no button or text, and hides while there is none.
+
+## 1.2.2 (2026-12-05)
+
+- Follows Raidtech Edge Hub's Lite mode: no animations, no blur.
+
 ## 1.2.1 (2026-12-05)
 
 - Another Edge's island (a RaiderFlare raid, a reminder) no longer covers EdgeCord's header: EdgeCord starts under it while it is on screen.
