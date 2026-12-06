@@ -33,6 +33,8 @@ Edge, installed in one tap from its **Store**.
 
 While another Edge is on screen, EdgeCord lives in a small black pill at the top of the Xeneon, like a phone's dynamic
 island. It drops in from the top edge, morphs like a liquid drop and slips back when there is nothing to show.
+Raidtech Edge Hub draws it with the other Edges' islands (0.16 or later): it never covers a button or text, an incoming
+call goes first, and the control panel's **Edge Islands** card sets its place, its animations and whether it shows.
 
 | When | The island shows |
 |---|---|
