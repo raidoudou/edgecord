@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4 (2026-12-06)
+
+- The island slides with a little spring when it dodges EdgeCord's buttons, shrinks away into the top of the screen when there is no room, and drops back in when room comes back (still in Lite mode). Raidtech Edge Hub 0.15.1 does the same on the home screen.
+
 ## 1.2.3 (2026-12-06)
 
 - Another Edge's island (a RaiderFlare raid, an EdgePlay game, a FlareSync pop-up) no longer pushes EdgeCord down: it slides to a free spot of the header, where it covers no button or text, and hides while there is none.
