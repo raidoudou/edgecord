@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.1 (2026-12-06)
+
+- EdgeCord's icon in the dock and on the home screen is the same size as the other Edges' (Raidtech Edge Hub 0.16.10).
+
+## 1.4.0 (2026-12-06)
+
+- Next to other islands (Raidtech Edge Hub 0.16.7 or later), EdgeCord's island goes compact: a call shows only who is
+  speaking (or who spoke last), the time and the mic; an incoming call the caller and Answer; a message the round
+  avatar with the count on it and the time left as a ring; someone joining or leaving their avatar with a small + or −.
+
+## 1.3.1 (2026-12-06)
+
+- The Edge Island shows how long you have been in the call (Raidtech Edge Hub 0.16.3 or later).
+
 ## 1.3.0 (2026-12-06)
 
 - With Raidtech Edge Hub 0.16, the Edge Island is drawn by the hub: EdgeCord only describes it (`useIsland`). It follows the island settings of the control panel (position, animations, how many at once, on or off), shares the screen with the other Edges' islands (an incoming call goes first), can be swiped away, and recent messages stay in the control panel. Older hubs keep EdgeCord's own island.

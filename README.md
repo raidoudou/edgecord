@@ -33,12 +33,13 @@ Edge, installed in one tap from its **Store**.
 
 While another Edge is on screen, EdgeCord lives in a small black pill at the top of the Xeneon, like a phone's dynamic
 island. It drops in from the top edge, morphs like a liquid drop and slips back when there is nothing to show.
-Raidtech Edge Hub draws it with the other Edges' islands (0.16 or later): it never covers a button or text, an incoming
-call goes first, and the control panel's **Edge Islands** card sets its place, its animations and whether it shows.
+Raidtech Edge Hub draws it with the other Edges' islands (0.16.0 or later): it never covers a button or text, an
+incoming call goes first, and the control panel's **Edge Islands** card sets its place, its animations and whether it
+shows. Next to other islands it goes compact: who is speaking, the time in the call and the mic.
 
 | When | The island shows |
 |---|---|
-| You are in a voice channel | The faces of the people in the call, a green ripple around whoever speaks, a mic key and hang up |
+| You are in a voice channel | The faces of the people in the call, a green ripple around whoever speaks, how long you have been in the call, a mic key and hang up |
 | A call comes in | The caller, a ringing phone, Answer / Decline, a green light running around the edge |
 | A DM or a mention arrives | The sender and the start of the message for a few seconds; tap it to read the conversation |
 | Someone joins or leaves | Their face for a moment: "joined" with a green shock wave, "left" fading to grey |
