@@ -15,7 +15,7 @@ Edge, installed in one tap from its **Store**.
 > **no token grabbing, no self-bot**.
 
 <p align="center">
-  <img src="assets/edgecord-demo.gif" alt="EdgeCord on the Xeneon Edge: a voice call with who is speaking, mute, chat, channels, then the Edge Island on the home screen and a DM opened from it" width="100%">
+  <img src="assets/edgecord-demo.gif" alt="EdgeCord on the Xeneon Edge: a voice call with who is speaking, mute, chat, channels, then the Edge Island on the home screen with an incoming call and a DM opened from it" width="100%">
 </p>
 
 <p align="center"><sub>Demo with made-up people and messages. <a href="assets/edgecord-demo.mp4">Full-size video (2560 × 720)</a></sub></p>
