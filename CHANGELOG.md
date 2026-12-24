@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.0 (2026-12-24)
+
+- Hold someone's picture in a call to mute them for you, hold again to hear them: a ring fills around the picture, then the badge flies to its corner. Hold your own picture for your mic.
+- Volume profiles: save everyone's volume under a name (Game, Evening…) and put it all back with one tap under the call, also for those who join later.
+- Your first 4 favorite sounds get their own key under the big keys.
+- Quick replies are yours: the pencil next to them adds, changes, sorts and removes them.
+- An incoming call stops ringing on the Xeneon when the caller hangs up, if Discord says who is in the call.
+- Channels named in a message show their real name instead of #channel.
+- A wrong Client ID, Client Secret or redirect says which one it is and where to fix it.
+- Compact mode: the keys no longer pile up when the Xeneon is upright.
+
 ## 1.4.2 (2026-12-24)
 
 - No network when the PC starts, or Discord slow to answer: EdgeCord keeps its authorization and tries again by itself.

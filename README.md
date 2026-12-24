@@ -15,18 +15,19 @@ Edge, installed in one tap from its **Store**.
 > **no token grabbing, no self-bot**.
 
 <p align="center">
-  <img src="assets/edgecord-demo.gif" alt="EdgeCord on the Xeneon Edge: a voice call with who is speaking, mute, chat, channels, then the Edge Island on the home screen with an incoming call and a DM opened from it" width="100%">
+  <img src="assets/edgecord-demo.gif" alt="EdgeCord on the Xeneon Edge: a voice call with who is speaking, a friend muted then heard again by holding their picture, a volume profile, a favorite sound, channels, then the Edge Island on the home screen with an incoming call and a DM opened from it" width="100%">
 </p>
 
 <p align="center"><sub>Demo with made-up people and messages. <a href="assets/edgecord-demo.mp4">Full-size video (2560 × 720)</a></sub></p>
 
 ## What it does
 
-- **Voice**: your voice channel, who is speaking, mute / deafen (hold Mic to talk), hang up, per-person volume, "mute for me"
+- **Voice**: your voice channel, who is speaking, mute / deafen (hold Mic to talk), hang up, per-person volume; **hold someone's picture** to mute them for you, hold again to hear them
+- **Volume profiles**: everyone's volume saved under a name (Game, Evening…), put back with one tap, also for those who join later
 - **Channels**: favorite and recent voice channels, every server with who is inside, join with one tap
-- **Chat**: voice channel chat or any text channel, formatting, spoilers, images, GIFs, replies, reactions, send messages and quick replies
+- **Chat**: voice channel chat or any text channel, formatting, spoilers, images, GIFs, replies, reactions, send messages and your own quick replies
 - **Direct messages** and group DMs, **incoming calls** (answer / decline), mention and DM **notifications**
-- **Soundboard**, camera, screen share, microphone / output device, noise suppression, echo cancellation
+- **Soundboard**, with your favorite sounds one tap away under the main keys; camera, screen share, microphone / output device, noise suppression, echo cancellation
 - **Streamer mode** (hides messages and private names), themes, adjustable size for the touchscreen
 
 ### Edge Island
