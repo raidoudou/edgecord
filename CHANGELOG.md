@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 (2026-12-24)
+
+- Hide the chat with the key in its corner: the call takes the whole width, and the chat stays one tap away in its tab. The key comes back at the end of the header.
+- The streams key opens the Discord EdgeCord is connected to, no longer Discord Canary or PTB when Windows gives them Discord's links.
+- With several Discord apps open, messages, camera and declined calls also go to the one EdgeCord is connected to.
+
 ## 1.5.1 (2026-12-24)
 
 - Tapping someone in the call opens their panel again (volume, mute for me): on the touchscreen it closed as soon as it opened since 1.5.0.
