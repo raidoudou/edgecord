@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 (2026-12-24)
+
+- A new logo, in the same style as the other Edges: you in the green ring, your friends on each side, your voice under you.
+
 ## 1.6.0 (2026-12-24)
 
 - Hide the chat with the key in its corner: the call takes the whole width, and the chat stays one tap away in its tab. The key comes back at the end of the header.

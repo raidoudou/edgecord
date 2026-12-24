@@ -63,8 +63,8 @@ in place and keeps your settings.
   <img src="assets/logo-small.svg" width="96" alt="EdgeCord logo, small sizes">
 </p>
 
-Your voice channel: you in the middle, in the green ring of whoever speaks, your friends on each side, the Xeneon
-bar under you. In color in the Edges app and the Store; in one color (`assets/logo-mono.svg`, `currentColor`) in the
+Your voice channel: you in the middle, in the green ring of whoever speaks, your friends on each side, your voice
+under you. In color in the Edges app and the Store; in one color (`assets/logo-mono.svg`, `currentColor`) in the
 dock and on the home screen. Under 24 px, only you and the ring are kept (`logo-small.svg`, `logo-mono-small.svg`).
 
 ## Source code

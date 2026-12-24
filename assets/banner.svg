@@ -16,7 +16,7 @@
   <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#24223a"/>
 
   <!-- left column: 64 from the edge, from y 66 (top of the Edge) to y 254 (bottom of the Edge) -->
-  <svg x='64' y='66' width='68' height='68' viewBox='0 0 120 120'><rect width='120' height='120' rx='26' fill='#3B30A6'/><g transform='translate(0 2)'><clipPath id='speak-27'><circle cx='27' cy='54' r='14'/></clipPath><circle cx='27' cy='54' r='14' fill='#6A5FD6'/><g clip-path='url(#speak-27)' fill='#2A2272'><circle cx='27' cy='50.92' r='4.76'/><ellipse cx='27' cy='62.68' rx='8.68' ry='5.88'/></g><clipPath id='speak-93'><circle cx='93' cy='54' r='14'/></clipPath><circle cx='93' cy='54' r='14' fill='#6A5FD6'/><g clip-path='url(#speak-93)' fill='#2A2272'><circle cx='93' cy='50.92' r='4.76'/><ellipse cx='93' cy='62.68' rx='8.68' ry='5.88'/></g><circle cx='60' cy='50' r='29' fill='#3B30A6'/><circle cx='60' cy='50' r='24.5' fill='none' stroke='#2FD07A' stroke-width='5'/><clipPath id='speak-c'><circle cx='60' cy='50' r='19'/></clipPath><circle cx='60' cy='50' r='19' fill='#ffffff'/><g clip-path='url(#speak-c)' fill='#3B30A6'><circle cx='60' cy='45.82' r='6.46'/><ellipse cx='60' cy='61.78' rx='11.78' ry='7.98'/></g><rect x='19' y='86' width='82' height='19' rx='9.5' fill='#0E0B24' stroke='#8F80FF' stroke-opacity='.55' stroke-width='2'/><rect x='29' y='93.5' width='28' height='4' rx='2' fill='#3A3470'/><circle cx='89' cy='95.5' r='4' fill='#2FD07A'/></g></svg>
+  <svg x="64" y="66" width="68" height="68" viewBox="0 0 120 120"><defs><mask id="edgecord-gap"><rect width="120" height="120" fill="#fff"/><circle cx="60" cy="43" r="32" fill="#000"/></mask></defs><rect width="120" height="120" rx="26" fill="#5B50DC"/><g fill="#393097" transform="translate(0 5)"><g mask="url(#edgecord-gap)"><circle cx="22" cy="47" r="15"/><circle cx="98" cy="47" r="15"/></g><circle cx="60" cy="43" r="28"/><rect x="21" y="88" width="6" height="6" rx="3"/><rect x="30" y="84.5" width="6" height="13" rx="3"/><rect x="39" y="87" width="6" height="8" rx="3"/><rect x="75" y="87" width="6" height="8" rx="3"/><rect x="84" y="84.5" width="6" height="13" rx="3"/><rect x="93" y="88" width="6" height="6" rx="3"/><rect x="48" y="82.5" width="6" height="17" rx="3"/><rect x="57" y="79" width="6" height="24" rx="3"/><rect x="66" y="82.5" width="6" height="17" rx="3"/></g><g fill="#151A2C"><g mask="url(#edgecord-gap)"><circle cx="22" cy="47" r="15"/><circle cx="98" cy="47" r="15"/></g><circle cx="60" cy="43" r="28"/><rect x="21" y="88" width="6" height="6" rx="3"/><rect x="30" y="84.5" width="6" height="13" rx="3"/><rect x="39" y="87" width="6" height="8" rx="3"/><rect x="75" y="87" width="6" height="8" rx="3"/><rect x="84" y="84.5" width="6" height="13" rx="3"/><rect x="93" y="88" width="6" height="6" rx="3"/></g><g fill="#5B50DC"><circle cx="20.5" cy="43" r="4"/><path d="M13.5 55.5a7 5.5 0 0 1 14 0z"/><circle cx="99.5" cy="43" r="4"/><path d="M92.5 55.5a7 5.5 0 0 1 14 0z"/></g><g fill="#5FF0A0"><path fill-rule="evenodd" d="M60 19a24 24 0 1 0 .01 0ZM60 24a19 19 0 1 1-.01 0Z"/><circle cx="60" cy="38" r="6"/><path d="M49 56a11 9 0 0 1 22 0z"/><rect x="48" y="82.5" width="6" height="17" rx="3"/><rect x="57" y="79" width="6" height="24" rx="3"/><rect x="66" y="82.5" width="6" height="17" rx="3"/></g></svg>
   <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">EdgeCord</text>
   <text x="64" y="180" font-size="22" font-weight="600" fill="#ecebf7">Discord by touch, on your</text>
   <text x="64" y="210" font-size="22" font-weight="600" fill="#a99bff">CORSAIR XENEON EDGE</text>
@@ -39,7 +39,7 @@
 
     <!-- dock: 4 slots on a 30 rhythm -->
     <rect x="20" y="36" width="44" height="132" rx="10" fill="#1a1830"/>
-    <rect x="29" y="44" width="26" height="26" rx="8" fill="#3B30A6"/>
+    <rect x="29" y="44" width="26" height="26" rx="8" fill="#5B50DC"/>
     <use href="#i-voice" xlink:href="#i-voice" transform="translate(34 49) scale(.667)" color="#ffffff"/>
     <use href="#i-chat" xlink:href="#i-chat" transform="translate(34 79) scale(.667)" color="#6f6a92"/>
     <use href="#i-bell" xlink:href="#i-bell" transform="translate(34 109) scale(.667)" color="#6f6a92"/>
@@ -76,7 +76,7 @@
     <circle cx="372" cy="88" r="8" fill="#B5577F"/>
     <text x="386" y="85" font-size="9.5" font-weight="700" fill="#cfcbe8">Kenza</text>
     <text x="386" y="97" font-size="10.5" fill="#b4b0cf">yes, give me 2 min</text>
-    <rect x="452" y="106" width="94" height="20" rx="10" fill="#3B30A6"/>
+    <rect x="452" y="106" width="94" height="20" rx="10" fill="#5B50DC"/>
     <text x="463" y="119.5" font-size="10.5" fill="#ffffff">I'm in, go</text>
     <rect x="364" y="136" width="182" height="20" rx="10" fill="#111020" stroke="#2c2a3c"/>
     <text x="376" y="149.5" font-size="9.5" fill="#5d5880">Message #squad-night</text>
