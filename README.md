@@ -24,10 +24,10 @@ Edge, installed in one tap from its **Store**.
 
 - **Voice**: your voice channel, who is speaking, mute / deafen (hold Mic to talk), hang up, per-person volume, "mute for me"
 - **Channels**: favorite and recent voice channels, every server with who is inside, join with one tap
-- **Chat**: voice channel chat or any text channel, images, GIFs, replies, reactions, send messages and quick replies
+- **Chat**: voice channel chat or any text channel, formatting, spoilers, images, GIFs, replies, reactions, send messages and quick replies
 - **Direct messages** and group DMs, **incoming calls** (answer / decline), mention and DM **notifications**
 - **Soundboard**, camera, screen share, microphone / output device, noise suppression, echo cancellation
-- **Streamer mode** (blurs messages and names), themes, adjustable size for the touchscreen
+- **Streamer mode** (hides messages and private names), themes, adjustable size for the touchscreen
 
 ### Edge Island
 

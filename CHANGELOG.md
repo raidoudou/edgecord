@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.4.2 (2026-12-24)
+
+- No network when the PC starts, or Discord slow to answer: EdgeCord keeps its authorization and tries again by itself.
+- Sending a message puts back your clipboard whatever it held (pictures and files too), and the message you had started to type in Discord.
+- What you type stays with its conversation: it can no longer be sent to another one.
+- Hold Mic to talk: the mic closes if the view goes away while you hold.
+- Changing voice channel quickly no longer shows people from the previous one.
+- Chat: Discord's formatting (bold, italic, code…) and spoilers hidden until you tap; reading older messages is no longer interrupted by new ones; switching chats no longer leaves the old messages; an edited old message no longer comes back as new.
+- Unread DMs are counted even when their conversation is the one picked for the chat.
+- Streamer mode also hides names in DMs, calls, notifications and the island.
+- An incoming call can be declined from the compact island, and stops ringing when Discord closes.
+
 ## 1.4.1 (2026-12-06)
 
 - EdgeCord's icon in the dock and on the home screen is the same size as the other Edges' (Raidtech Edge Hub 0.16.10).
