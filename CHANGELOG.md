@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1 (2026-12-24)
+
+- Tapping someone in the call opens their panel again (volume, mute for me): on the touchscreen it closed as soon as it opened since 1.5.0.
+
 ## 1.5.0 (2026-12-24)
 
 - Hold someone's picture in a call to mute them for you, hold again to hear them: a ring fills around the picture, then the badge flies to its corner. Hold your own picture for your mic.
