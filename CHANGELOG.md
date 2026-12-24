@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.0 (2026-12-24)
+
+- Favorite friends: star someone in a call, in a channel or from Choose friends, and see where they are in voice, with Join.
+- An alert when a favorite friend comes to voice, on any server you share, or when someone opens one of your favorite channels. It shows in EdgeCord and in the island, within about 15 seconds. The bell on a channel's card turns its alerts off, and Voice alerts in the settings turns them all off.
+- Clear your notifications: all at once or one conversation in the bell, or every direct message above their list. Discord itself still shows them unread.
+- With the Xeneon upright, the call's keys are on two rows and no longer overlap.
+
 ## 1.6.1 (2026-12-24)
 
 - A new logo, in the same style as the other Edges: you in the green ring, your friends on each side, your voice under you.
